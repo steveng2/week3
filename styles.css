@@ -1,0 +1,42 @@
+#wrapper {
+    background-color: rgb(218, 189, 189);
+    width: 300px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 6px;
+
+}
+
+h1 {
+    background-color: blanchedalmond;
+}
+
+
+p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+button {
+    background-color: hsl(245, 86%, 91%);
+    padding: 5px;
+    margin: 3px;
+    border-radius: 5px;
+    border-style: inset;
+
+}
+
+button:hover {
+    background-color: hsl(245, 86%, 83%);
+    cursor: pointer;
+
+}
+
+#count {
+    font-family: monospace;
+    font-weight: 100;
+    text-shadow: 2px 5px gray;
+    display: flex;
+    align-self: center;
+    color: green;
+}
